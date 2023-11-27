@@ -2,8 +2,5 @@ Welkom in de wiki van de leertaak: "_Look and Feel Corporate Identity_".
 
 De wiki is opgezet in een aantal onderwerpen:
 
--
--
--
--
--
+- [Ontwerpen ✏️](https://github.com/TygoWolven/look-and-feel-corporate-identity/wiki/1.-Ontwerpen-%E2%9C%8F%EF%B8%8F)
+- [Bouwen 🔨](https://github.com/TygoWolven/look-and-feel-corporate-identity/wiki/2.-Bouwen-%F0%9F%94%A8)
